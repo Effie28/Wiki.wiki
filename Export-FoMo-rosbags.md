@@ -14,5 +14,5 @@ cp /mnt/bigfoot/Deployment_2_21nov2024/gnss/mcap_emlid_rosbag/ /media/effie/Effi
 
 4. Export FoMo trajectory from Deployment day:
 ```
-python3 fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_21nov2024/mcap_magenta -o /media/effie/Effie_SSD/FoMo/D2_magenta_all -c config/GT_export/effie.yaml
+python3 ~/repos/fomo-sdk/fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_21nov2024/mcap_magenta -o /media/effie/Effie_SSD/FoMo/Deployment_2_21nov2024/mcap_magenta -c ~/repos/fomo-sdk/config/GT_export/effie.yaml
 ```
