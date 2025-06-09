@@ -10,6 +10,8 @@ git clone git@github.com:norlab-ulaval/fomo-sdk.git
 ```
 cp /mnt/bigfoot/Deployment_2_21nov2024/gnss/mcap_emlid_rosbag/ /media/effie/Effie_SSD/FoMo/Deployment_2_21nov2024/mcap_emlid_rosbag/
 ```
+![image](https://github.com/user-attachments/assets/127e8b51-1f74-4958-abb8-323bc90c93c8)
+
 4. Export FoMo trajectory from Deployment day:
 ```
 python3 fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_21nov2024/mcap_magenta -o /media/effie/Effie_SSD/FoMo/D2_magenta_all -c config/GT_export/effie.yaml
