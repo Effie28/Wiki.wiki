@@ -27,7 +27,7 @@ python3 ~/repos/fomo-sdk/fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_
 | Deployment 3   | 2024-11-28 | Clear sky                   | ✅   | ❌   | ❌     | ✅        | ✅       | ❌      | /emlid/front, /emlid/left, /emlid/right                | ?                       | mcap_emlid_rosbag   | Stable signals                                                 |
 | Deployment 4   | 2025-01-10 | Packed snow, sunny sky       | ✅   | ❌   | ✅     | ✅        | ❌       | ✅      | /emlid_new/front, /emlid_new/left, /emlid_new/right    | ❌                      | M2_emlid_rosbag     | Stable signals                                                 |
 | Deployment 5   | 2025-01-29 | Heavy snow, clear sky        | ✅   | ✅   | ⚠️     | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ❌                      | 290125_emlid_M2     | Stable signals                                                 |
-| Deployment 6   | 2025-03-10 | Snowing                      | ✅   | ✅   | ⚠️     | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ✅                      | M2_10march          | ❌ Unusable data from **15:50 → 16:45** (30 meters uncertainty) |
+| Deployment 6   | 2025-03-10 | Snowing                      | ✅   | ✅   | ⚠️     | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ✅                      | M2_10march          | Unusable data from **15:50 → 16:45** (30 meters uncertainty) |
 
 ## Legend
 
