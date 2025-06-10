@@ -21,12 +21,12 @@ python3 ~/repos/fomo-sdk/fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_
 
 ## FoMo runs
 
-| Deployment Day | Date       | Red | Blue | Green | Magenta | Yellow | Orange | Emlid M2 topic name | GNSS File Name       | Weather                          |
-|:---------------|:------------|:------|:------|:--------|:--------|:---------|:---------|:---------------------|:----------------------|:--------------------------------|
-| Deployment 2   | 2024-11-21 | ✅    | ✅    | ✅      | ✅      | ✅       | ✅       | /emlid/front, /emlid/back, /emlid/middle               | mcap_emlid_rosbag       | Clear sky, stable signals       |
-| Deployment 3   | 2024-11-28 | ✅    | ❌    | ❌      | ✅      | ✅       | ❌       | /emlid/front, /emlid/left, /emlid/right               | mcap_emlid_rosbag       | Clear sky, stable signals       |
-| Deployment 4   | 2025-01-10 | ✅    | ❌    | ✅      | ✅      | ❌       | ✅       | /emlid_new/front, /emlid_new/left, /emlid_new/right               | M2_emlid_rosbag       | Clear sky, stable signals       |
-| Deployment 5   | 2025-01-29 | ✅    | ✅    | alternative      | ✅      | ✅       | ✅       | /emlid/front, /emlid/left, /emlid/right               | 290125_emlid_M2       | Clear sky, stable signals       |
-| Deployment 6   | 2025-03-10 | ✅    | ✅    | alternative      | ✅      | ✅       | ✅       | /emlid/front, /emlid/left, /emlid/right               | 290125_emlid_M2       | Clear sky, stable signals       |
+| Deployment Day | Date       | Red | Blue | Green | Magenta | Yellow | Orange | Emlid M2 topic name | /emlid topic in rosbag | GNSS File Name       | Notes                          |
+|:---------------|:------------|:------ |:------|:------|:--------|:--------|:---------|:---------|:---------------------|:----------------------|:--------------------------------|
+| Deployment 2   | 2024-11-21 | ✅    | ✅    | ✅      | ✅      | ✅       | ✅       | /emlid/front, /emlid/back, /emlid/middle               | ✅       | mcap_emlid_rosbag       | Clear sky, stable signals       |
+| Deployment 3   | 2024-11-28 | ✅    | ❌    | ❌      | ✅      | ✅       | ❌       | /emlid/front, /emlid/left, /emlid/right               | ?       | mcap_emlid_rosbag       | Clear sky, stable signals       |
+| Deployment 4   | 2025-01-10 | ✅    | ❌    | ✅      | ✅      | ❌       | ✅       | /emlid_new/front, /emlid_new/left, /emlid_new/right               | ❌       | M2_emlid_rosbag       | Clear sky, stable signals       |
+| Deployment 5   | 2025-01-29 | ✅    | ✅    | alternative      | ✅      | ✅       | ✅       | /emlid/front, /emlid/left, /emlid/right               | ❌       | 290125_emlid_M2       | Clear sky, stable signals       |
+| Deployment 6   | 2025-03-10 | ✅    | ✅    | alternative      | ✅      | ✅       | ✅       | /emlid/front, /emlid/left, /emlid/right               | ✅       | M2_10march       | Unusable data 15h50 -> 16h45 (30 meters uncertainty)       |
 
 ## Logs
