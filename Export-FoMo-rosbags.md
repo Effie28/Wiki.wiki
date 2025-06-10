@@ -21,13 +21,13 @@ python3 ~/repos/fomo-sdk/fomo_sdk/export_subbag.py -i /mnt/bigfoot/Deployment_2_
 
 ## FoMo runs
 
-| Deployment Day | Date       | Red | Blue | Green | Magenta | Yellow | Orange | Emlid M2 Topic Name                                    | /emlid Topic in Rosbag | GNSS File Name      | Weather            | Notes                                                         |
-|:---------------|:------------|:-----|:-----|:-------|:----------|:---------|:--------|:--------------------------------------------------------|:------------------------|:-------------------|:-------------------|:---------------------------------------------------------------|
-| Deployment 2   | 2024-11-21 | ✅   | ✅   | ✅     | ✅        | ✅       | ✅      | /emlid/front, /emlid/back, /emlid/middle               | ✅                      | mcap_emlid_rosbag   | Cloudy          | Stable signals                                                 |
-| Deployment 3   | 2024-11-28 | ✅   | ❌   | ❌     | ✅        | ✅       | ❌      | /emlid/front, /emlid/left, /emlid/right                | ?                       | mcap_emlid_rosbag   | Clear sky          | Stable signals                                                 |
-| Deployment 4   | 2025-01-10 | ✅   | ❌   | ✅     | ✅        | ❌       | ✅      | /emlid_new/front, /emlid_new/left, /emlid_new/right    | ❌                      | M2_emlid_rosbag     | Packed snow, sunny sky          | Stable signals                                                 |
-| Deployment 5   | 2025-01-29 | ✅   | ✅   | ⚠️  | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ❌                      | 290125_emlid_M2     | Heavy snow, clear sky          | Stable signals                                                 |
-| Deployment 6   | 2025-03-10 | ✅   | ✅   | ⚠️  | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ✅                      | M2_10march          | Snowing             | ❌ Unusable data from **15:50 → 16:45** (30 meters uncertainty) |
+| Deployment Day | Date       | Weather                     | Red | Blue | Green | Magenta | Yellow | Orange | Emlid M2 Topic Name                                    | /emlid Topic in Rosbag | GNSS File Name      | Notes                                                         |
+|:-------------------|:-----------------|:-----------------------------|:-----|:-----|:-----|:-----|:-----|:-----|:--------------------------------------------------------|:------------------------|:-------------------|:---------------------------------------------------------------|
+| Deployment 2   | 2024-11-21 | Cloudy                      | ✅   | ✅   | ✅     | ✅        | ✅       | ✅      | /emlid/front, /emlid/back, /emlid/middle               | ✅                      | mcap_emlid_rosbag   | Stable signals                                                 |
+| Deployment 3   | 2024-11-28 | Clear sky                   | ✅   | ❌   | ❌     | ✅        | ✅       | ❌      | /emlid/front, /emlid/left, /emlid/right                | ?                       | mcap_emlid_rosbag   | Stable signals                                                 |
+| Deployment 4   | 2025-01-10 | Packed snow, sunny sky       | ✅   | ❌   | ✅     | ✅        | ❌       | ✅      | /emlid_new/front, /emlid_new/left, /emlid_new/right    | ❌                      | M2_emlid_rosbag     | Stable signals                                                 |
+| Deployment 5   | 2025-01-29 | Heavy snow, clear sky        | ✅   | ✅   | ⚠️     | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ❌                      | 290125_emlid_M2     | Stable signals                                                 |
+| Deployment 6   | 2025-03-10 | Snowing                      | ✅   | ✅   | ⚠️     | ✅        | ✅       | ✅      | /emlid/front, /emlid/left, /emlid/right                | ✅                      | M2_10march          | ❌ Unusable data from **15:50 → 16:45** (30 meters uncertainty) |
 
 ## Legend
 
