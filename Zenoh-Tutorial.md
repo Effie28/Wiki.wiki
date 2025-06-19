@@ -2,4 +2,27 @@
 ```
 sudo apt install ros-$ROS_DISTRO-rmw-zenoh-cpp
 ```
-## 2. 
+## 2. Create a Zenoh folder on your computer
+```
+mkdir ~/zenoh
+```
+## 3. Add the [router](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Router-parameters-and-example), [session](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Session-parameters-and-example) Zenoh configuration files and launch file :
+```
+cd ~/zenoh
+wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/launch-zenoh.sh
+wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_router.json5
+wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_session.json5
+```
+## 4. Setting up environnment (Kill  old rmw, source `ros` and `zenoh_rmw`) 
+```
+pkill -9 -f ros && ros2 daemon stop
+source /opt/ros/$ROS_DISTRO/local_setup.bash
+export RMW_IMPLEMENTATION=rmw_zenoh_cpp
+cd ~/zenoh
+chmod +x launch-zenoh.sh
+```
+## 5. Launch zenoh script
+```
+cd ~/zenoh
+bash launch-zenoh.sh
+```
