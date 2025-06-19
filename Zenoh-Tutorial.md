@@ -13,7 +13,14 @@ wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/laun
 wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_router.json5
 wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_session.json5
 ```
-## 4. Setting up environnment (Kill  old rmw, source `ros` and `zenoh_rmw`) 
+## 4. Add the sourcing for the configuration files in your `.bashrc`
+Add those lines your `.bashrc`:
+```shell
+export ZENOH_ROUTER_CONFIG_URI=~/zenoh/zenoh_router.json5
+export ZENOH_SESSION_CONFIG_URI=~/zenoh/zenoh_session.json5
+```
+
+## 5. Set up the environnment (Kill  old rmw, source `ros` and `zenoh_rmw`) 
 ```shell
 pkill -9 -f ros && ros2 daemon stop
 source /opt/ros/$ROS_DISTRO/local_setup.bash
@@ -21,12 +28,12 @@ export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 cd ~/zenoh
 chmod +x launch-zenoh.sh
 ```
-## 5. Launch zenoh script
+## 6. Launch zenoh script
 ```shell
 cd ~/zenoh
 bash launch-zenoh.sh
 ```
-## 6. Finally test that everything is working
+## 7. Finally test that everything is working
 Open one terminal and paste
 ```shell
 export RMW_IMPLEMENTATION=rmw_zenoh_cpp
@@ -38,3 +45,30 @@ export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 ros2 run demo_nodes_cpp listener
 ```
 You should see `Hello World` in both terminals. :tada:
+
+## 8. Example: connect to `castor`
+Change the ip in the `zenoh_router.json5` config file for castor ip
+```json5
+  connect: {
+    timeout_ms: { router: -1, peer: -1, client: 0 },
+    endpoints: 
+      {
+        /// connect to castor_norlab WiFi Network and put here castor ip (192.168.4.2)
+        router: ["tcp/192.168.4.2:7447"], 
+        peer: [],
+        client: [],
+    },
+
+    exit_on_failure: { router: false, peer: false, client: true },
+    retry: {
+      period_init_ms: 1000,
+      period_max_ms: 4000,
+      period_increase_factor: 2,
+    },
+  },
+```
+Set the `$ROS_DOMAIN_ID` to castor and launch Zenoh
+```shell
+export ROS_DOMAIN_ID=4
+shell launch-zenoh.sh
+```
