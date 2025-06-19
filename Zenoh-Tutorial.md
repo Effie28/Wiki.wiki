@@ -26,3 +26,15 @@ chmod +x launch-zenoh.sh
 cd ~/zenoh
 bash launch-zenoh.sh
 ```
+## 6. Finally test that everything is working
+Open one terminal and paste
+```
+export RMW_IMPLEMENTATION=rmw_zenoh_cpp
+ros2 run demo_nodes_cpp talker
+```
+Open a second terminal and paste
+```
+export RMW_IMPLEMENTATION=rmw_zenoh_cpp
+ros2 run demo_nodes_cpp listener
+```
+You should see `Hello World` in both terminals. :tada:
