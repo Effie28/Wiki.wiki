@@ -70,5 +70,5 @@ Change the ip in the `zenoh_router.json5` config file for castor ip
 Set the `$ROS_DOMAIN_ID` to castor and launch Zenoh
 ```shell
 export ROS_DOMAIN_ID=4
-shell launch-zenoh.sh
+bash ~/zenoh/launch-zenoh.sh
 ```
