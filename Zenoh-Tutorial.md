@@ -46,6 +46,8 @@ ros2 run demo_nodes_cpp listener
 ```
 You should see `Hello World` in both terminals. :tada:
 
+---
+
 ## 8. Example: connect to `castor`
 Change the ip in the `zenoh_router.json5` config file for castor ip
 ```json5
