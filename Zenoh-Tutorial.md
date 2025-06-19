@@ -48,7 +48,7 @@ You should see `Hello World` in both terminals. :tada:
 
 ---
 
-## 8. Example: connect to `castor`
+## Connection example: connect to `castor`
 Change the ip in the `zenoh_router.json5` config file for castor ip
 ```json5
   connect: {
